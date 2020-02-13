@@ -32,7 +32,7 @@ It is in Json format. Each code snippet corresponds to：
 where `methbody` represents the field that stores the body of source code snippet (using 'method' as minimum storage unit), `apiseq` contains the API sequence that appear in the code, `methname` refers to the method name of the source code, `id` indicates the globally unique id(UUID) for each code snippet.
 
 # QAset
-The current QAset could be downloaded from [here](https://github.com/BASE-LAB-SJTU/CosBench/wiki/Current-Experiment-Results-and-Raw-Data).
+The current QAset could be downloaded from [here](https://github.com/BASE-LAB-SJTU/CosBench/wiki/Current-Experiment-Results-and-Raw-Data) (2020-02-13 updated).
 
 This Json file contains 52 queries and corresponding answers.
 Each QA item corresponds to：
