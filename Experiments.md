@@ -1,9 +1,9 @@
-# Experiments in the paper
+# Experiments of 6 code search methods in the paper
 We performed experiments on Cosbench using 6 methods, and the details are published in the paper "Are the Code Snippets What We Are Searching for? A Benchmark and an Empirical Study on Code Search with Natural-Language Queries". 
 
 The [experimental raw data](https://drive.google.com/open?id=1Gi-JQauyu-pTSrks7fAhA-XJV3DEcXBZ) of our experiments.
 
-# Experiments on current QASet
+# Experiments of 6 code search methods on current QASet
 
 Since the QAset is incomplete, the potential answers will continue to increase. The experimental results based on the current QAset are [here](https://github.com/BASE-LAB-SJTU/CosBench/wiki/Current-Experiment-Results-and-Raw-Data).
 
@@ -11,7 +11,7 @@ For the convenience of Evaluation, we provide the Top-20 search answers given by
 
 It should be noted that due to various factors (for example, different versions of the library used and the external data set), the Top-20 search answers obtained by the search method may be different. We only provide Top-20 search answers used in our experiments.
 
-# Experiments 
+# Experiments of new code search methods
 If you want to use Cosbench to evaluate your code search method, The next steps may be helpful. 
 
 1. you may need to add more potential answers in the search answer obtained by your method to the [QAset](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/resources/CosBench/query2answer.json) before evaluation since the current QAset is incomplete.  
