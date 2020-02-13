@@ -5,7 +5,17 @@ The [experimental raw data](https://drive.google.com/open?id=1Gi-JQauyu-pTSrks7f
 
 # Experiments on current QASet
 
-Since the QAset is incomplete, the potential answers will continue to increase. Some experimental results based on the new QAset are [here](https://github.com/BASE-LAB-SJTU/CSES_IR/wiki/Experiment-Results-and-Raw-Data).
+Since the QAset is incomplete, the potential answers will continue to increase. The experimental results based on the current QAset are [here](https://github.com/BASE-LAB-SJTU/CosBench/wiki/Current-Experiment-Results-and-Raw-Data).
+
+For the convenience of Evaluation, we provide the Top-20 search answers given by the 6 code search methods in the `test/resources/searchResult` folder. You can obtain the Evaluation results in `test/resources/evaluateResult` folder by modifying the` test/java/CS/Evaluate/EvaluateResult` file.
+
+It should be noted that due to various factors (for example, different versions of the library used and the external data set), the Top-20 search answers obtained by the search method may be different. We only provide Top-20 search answers used in our experiments.
 
 # Experiments 
-If you want to use Cosbench on a new code search method, you may need to add more potential answers to the QAset before evaluation. 
+If you want to use Cosbench to evaluate your code search method, The next steps may be helpful. 
+
+1. you may need to add more potential answers in the search answer obtained by your method to the [QAset](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/resources/CosBench/query2answer.json) before evaluation since the current QAset is incomplete.  
+
+2. Add a file in `test/resources/searchResult` which contained the code ids of search answers returned by your methods. One query per line in this file. Each line contains code ids of top-k search answers for this query.
+
+3. You can obtain the Evaluation results in `test/resources/evaluateResult` folder by modifying and running the` test/java/CS/Evaluate/EvaluateResult` file.
