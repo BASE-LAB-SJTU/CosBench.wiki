@@ -5,7 +5,7 @@ Cosbench = Codebase + QAset + Metrics
 We provided two versions of our Codebase.
 
 ## origin version
-The Codebase could be downloaded from [google drive](https://drive.google.com/file/d/1ADAP8-04o_EA-HOvQPwucudtufexLan5/view?usp=sharing).
+The Codebase could be downloaded from [google drive](https://drive.google.com/file/d/1e6FPwaqSISTusLfwjrAB5k5lBzHVa_tI/view?usp=sharing).
 
 This .tar.gz package contains 4,199,769 java snippets which are not processed.
 It is in TXT format, one code snippet per line.
@@ -19,6 +19,7 @@ It is in Json format. Each code snippet corresponds to：
 ```
 [   
     {
+        "docstring_tokens" : "xxx",        
         "methbody" : "xxx",
         "apiseq"   : "xxx",
         "tokens"   : "xxx",
@@ -29,7 +30,7 @@ It is in Json format. Each code snippet corresponds to：
 ]
 ```
 
-where `methbody` represents the field that stores the body of source code snippet (using 'method' as minimum storage unit), `apiseq` contains the API sequence that appear in the code, `methname` refers to the method name of the source code, `id` indicates the globally unique id(UUID) for each code snippet.
+where `docstring_tokens` refers to the documentation of the source code, `methbody` represents the field that stores the body of source code snippet (using 'method' as minimum storage unit), `apiseq` contains the API sequence that appear in the code, `methname` refers to the method name of the source code, `id` indicates the globally unique id(UUID) for each code snippet.
 
 # QAset
 The current QAset could be downloaded from [here](https://github.com/BASE-LAB-SJTU/CSES_IR/blob/master/src/test/resources/CosBench/query2answer.json) (2020-02-13 updated).
