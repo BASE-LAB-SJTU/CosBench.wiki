@@ -20,11 +20,11 @@ It is in Json format. Each code snippet corresponds to：
 [   
     {
         "docstring_tokens" : "xxx",        
-        "methbody" : "xxx",
-        "apiseq"   : "xxx",
-        "tokens"   : "xxx",
-        "methname" : "xxx",
-        "id"       : "xxx"
+        "methbody"         : "xxx",
+        "apiseq"           : "xxx",
+        "tokens"           : "xxx",
+        "methname"         : "xxx",
+        "id"               : "xxx"
     },
     ...
 ]
